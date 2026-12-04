@@ -261,3 +261,5 @@ X | O | O
 Game Draw!
 
 ```
+## RESULT:
+Thus, the Alpha-Beta pruning of the Minimax Search Algorithm was successfully implemented in Python for a Tic-Tac-Toe game. The algorithm efficiently evaluated possible moves and selected optimal moves by pruning unnecessary branches of the game tree.
